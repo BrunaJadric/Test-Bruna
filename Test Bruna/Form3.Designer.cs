@@ -60,6 +60,8 @@
             this.lstBills.Name = "lstBills";
             this.lstBills.Size = new System.Drawing.Size(321, 180);
             this.lstBills.TabIndex = 2;
+            this.lstBills.SelectedIndexChanged += new System.EventHandler(this.lstBills_SelectedIndexChanged);
+            this.lstBills.MouseDoubleClick += new System.Windows.Forms.MouseEventHandler(this.lstBills_MouseDoubleClick);
             // 
             // pretrazi
             // 

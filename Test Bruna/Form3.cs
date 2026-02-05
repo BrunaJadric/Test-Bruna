@@ -42,5 +42,15 @@ namespace Test_Bruna
         {
             this.Close();
         }
+
+        private void lstBills_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lstBills_MouseDoubleClick(object sender, MouseEventArgs e)
+        {
+            MessageBox.Show(lstBills.SelectedItem.ToString());
+        }
     }
 }
